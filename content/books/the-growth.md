@@ -20,4 +20,5 @@ then it means that I got to read it for free :)
 | ------------------------------------------------------ | -------- |
 | Dopamine Detox, The Art of Laziness and The Alchemist  | ₹111     |
 | The Subtle Art of Not Giving a F\*ck and Atomic Habits | ₹178     |
-| **Total**                                              | **₹289** |
+| Never Lie                                              | ₹96      |
+| **Total**                                              | **₹385** |
