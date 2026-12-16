@@ -1,7 +1,9 @@
 {{ define "main" }}
 <main class="container">
     {{ with .Parent }}
-    <a class="back" href="{{ .RelPermalink }}"><- <i>{{ if .IsHome }}Home{{ else }}{{ .Title }}{{ end }}</i></a>
+    <a class="back" href="{{ .RelPermalink }}"
+        >< <i>{{ if .IsHome }}Home{{ else }}{{ .Title }}{{ end }}</i></a
+    >
     {{ end }}
     <h1 class="page-title">{{ .Title }}</h1>
     {{ if eq .Section "blog" }} {{ with .Params.description }}

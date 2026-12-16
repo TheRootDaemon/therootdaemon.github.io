@@ -12,11 +12,7 @@
     tab-size: 4;
     line-height: 1.6;
     color: var(--color-text);
-    font-family: "JetBrains Mono", ui-monospace, monospace;
-    font-feature-settings:
-        "zero" 1,
-        "ss19" 1;
-    font-variant-ligatures: common-ligatures;
+    font-family: monospace;
 }
 
 .chroma code {

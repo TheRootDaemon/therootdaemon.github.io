@@ -44,8 +44,8 @@
     padding: 0.15em 0.6em;
 }
 
-:not(pre)>code {
-    font-family: "JetBrains Mono", ui-monospace, monospace;
+:not(pre) > code {
+    font-family: monospace;
     font-size: 0.9em;
     line-height: 1;
     font-style: italic;
@@ -97,7 +97,7 @@
     text-align: right;
 }
 
-.page-body p+p {
+.page-body p + p {
     margin-top: 1rem;
 }
 
@@ -112,7 +112,7 @@
     padding-left: 0.25rem;
 }
 
-.container li+li {
+.container li + li {
     margin-top: 0.35rem;
 }
 
