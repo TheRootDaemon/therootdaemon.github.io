@@ -7,7 +7,7 @@
 .back {
     display: inline-block;
     color: var(--color-muted);
-    font-size: 0.95rem;
+    font-size: 1.05rem;
     text-decoration: none;
     margin-bottom: 1rem;
     transition: color 0.2s ease;
@@ -21,7 +21,7 @@
 
 .meta {
     color: var(--color-muted);
-    font-size: 0.95rem;
+    font-size: 1.05rem;
 }
 
 .page-body {
@@ -45,7 +45,7 @@
 }
 
 :not(pre) > code {
-    font-family: monospace;
+    font-family: Consolas, Monaco, "DejaVu Sans Mono", monospace;
     font-size: 0.9em;
     line-height: 1;
     font-style: italic;

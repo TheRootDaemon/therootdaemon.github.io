@@ -21,7 +21,7 @@ h6 {
 body {
     background: var(--color-base);
     color: var(--color-text);
-    font-family: system-ui;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
     font-size: clamp(1.05rem, 0.85rem + 0.7vw, 1.2rem);
     line-height: clamp(1.5, 1.45 + 0.1vw, 1.6);
     min-height: calc(100vh + 1px);
